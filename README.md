@@ -1,3 +1,5 @@
+> **Archived:** This repository is no longer maintained. Use the current [RocketBrain template](https://github.com/kestrium/rocketbrain-template) instead.
+
 # claude-code-hooks
 
 Production Claude Code hooks from the ProtoNodeLabs workflow. Drop these into `~/.claude/scripts/` to give Claude persistent memory across sessions using [ClaudeBrain](https://github.com/ProtoNodeLabs/pnl-claude-workflow).
